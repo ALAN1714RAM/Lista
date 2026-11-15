@@ -1,7 +1,7 @@
 #EXTM3U x-tvg-url=""
 
 #EXTINF:-1 AZTECA UNO tvg-id="AztecaUno.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/azteca_uno.png" group-title="Entretenimiento", AZTECA UNO
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/165441.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9599.m3u8
 
 #EXTINF:-1 LAS ESTRELLAS tvg-id="LasEstrellas.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/las_estrellas.jpg" group-title="Entretenimiento", LAS ESTRELLAS
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
@@ -25,7 +25,7 @@ http://xdplus.site:2082/live/NHWSZ/YVKFH/241992.m3u8
 https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
 #EXTINF:-1 NU9VE tvg-id="GalaTV9Nacional.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nu9ve.png" group-title="Entretenimiento", NU9VE
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276785.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/415388.m3u8
 
 #EXTINF:-1 CANAL 10 tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/canal_10.png" group-title="Noticias", CANAL 10
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
@@ -50,6 +50,7 @@ https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
 
 
 #EXTINF:-1 TOONCAST tvg-logo="https://www.izzigo.tv/images/ch/113/LOGO/m/0" group-title="Infantil", TOONCAST
+http://xdplus.site:2082/live/NHWSZ/YVKFH/19567.m3u8
 
 #EXTINF:-1 DISCOVERY KIDS tvg-id="DiscoveryKids.mx" tvg-logo="https://www.izzigo.tv/images/repository/391/16388391-SNAPSHOT-m.jpg" group-title="Infantil", DISCOVERY KIDS
 
@@ -58,16 +59,16 @@ https://mdstrm.com/live-stream-playlist/60b56be1000ea50835fa1e63.m3u8
 
 
 #EXTINF:-1 NICK tvg-id="Nickelodeon.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nickelodeon.jpg" group-title="Infantil", NICK
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276830.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9576.m3u8
 
 #EXTINF:-1 DISNEY XD tvg-logo="https://images.istreamplanet.net/w_200,c_limit/dtv-latam-prod/fc733b59-b914-4a33-bbf6-adc3c151d9e9.png" group-title="Infantil", DISNEY XD
 
 
 #EXTINF:-1 CARTOON NETWORK tvg-id="CartoonNetwork.mx"" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/cartoon_network.jpg" group-title="Infantil", CARTOON NETWORK
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276838.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/54404.m3u8
 
 #EXTINF:-1 DISNEY CHANNEL tvg-id="DisneyChannel.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/disney_channel.png" group-title="Infantil", DISNEY CHANNEL
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/182093.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/439800.m3u8
 
 #EXTINF:-1 ADULT SWIM tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/adult_swim.png" group-title="Infantil", ADULT SWIM
 http://xdplus.site:2082/live/NHWSZ/YVKFH/622513.m3u8
@@ -97,19 +98,19 @@ http://xdplus.site:2082/live/NHWSZ/YVKFH/576583.m3u8
 http://xdplus.site:2082/live/NHWSZ/YVKFH/576582.m3u8
 
 #EXTINF:-1 GOLDEN EDGE tvg-id="GoldenEdge.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_edge.png" group-title="Cine & Series", GOLDEN EDGE
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/214681.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9505.m3u8
 
 #EXTINF:-1 GOLDEN PREMIER tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_premier.png" group-title="Cine & Series", GOLDEN PREMIER
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/214690.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/222829.m3u8
 
 #EXTINF:-1 TNT tvg-id="TNTMexico.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/tnt.png" group-title="Cine & Series", TNT
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276791.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9495.m3u8
 
 #EXTINF:-1 SPACE tvg-id="Space.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/space.jpg" group-title="Cine & Series", SPACE
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/173472.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/19454.m3u8
 
 #EXTINF:-1 AMC tvg-id="AMCLatinAmerica.us" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/amc.png" group-title="Cine & Series", AMC
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276770.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/439762.m3u8
 
 #EXTINF:-1 STUDIO UNIVERSAL tvg-id="StudioUniversal.mx" tvg-logo="https://www.izzigo.tv/images/repository/012/17133012-SNAPSHOT-m.jpg" group-title="Cine & Series", STUDIO UNIVERSAL
 
@@ -117,7 +118,7 @@ http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276770.m3u8
 
 
 #EXTINF:-1 CINECANAL tvg-id="Cinecanal.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/cinecanal.jpg" group-title="Cine & Series", CINECANAL
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276773.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9494.m3u8
 
 #EXTINF:-1 CINEMAX tvg-id="Cinemax.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/cinemax.png" group-title="Cine & Series", CINEMAX
 http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/295380.m3u8
@@ -150,7 +151,7 @@ http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276860.m3u8
 
 
 #EXTINF:-1 TELEMUNDO tvg-id="Telemundo.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telemundo_internacional.png" group-title="Entretenimiento", TELEMUNDO
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/295371.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/199197.m3u8
 
 #EXTINF:-1 UNICABLE tvg-id="Unicable.mx" tvg-logo="https://www.izzigo.tv/images/repository/322/13875322-SNAPSHOT-m.png" group-title="Entretenimiento", UNICABLE
 
@@ -159,7 +160,7 @@ http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/295371.m3u8
 #EXTINF:-1 LIFETIME tvg-id="Lifetime.mx" tvg-logo="https://www.izzigo.tv/images/repository/053/16333053-SNAPSHOT-m.jpg" group-title="Entretenimiento", LIFETIME
 
 #EXTINF:-1 PASIONES tvg-id="Pasiones.us" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/pasiones.png" group-title="Entretenimiento", PASIONES
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/295286.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/242017.m3u8
 
 #EXTINF:-1 DISTRITO COMEDIA tvg-id="DistritoComedia.mx" tvg-logo="https://www.izzigo.tv/images/repository/082/13807082-SNAPSHOT-m.png" group-title="Entretenimiento", DISTRITO COMEDIA 
 
@@ -167,7 +168,7 @@ http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/295286.m3u8
 http://xdplus.site:2082/live/NHWSZ/YVKFH/576546.m3u8
 
 #EXTINF:-1 SONY tvg-id="SonyChannel.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/sony.jpg" group-title="Cine & Series", SONY
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276858.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/199523.m3u8
 
 #EXTINF:-1 WARNER tvg-id="WarnerChannel.mx" tvg-id="WarnerChannelMexico.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/warner.png" group-title="Cine & Series", WARNER 
 http://xdplus.site:2082/live/NHWSZ/YVKFH/576555.m3u8
@@ -178,16 +179,15 @@ http://xdplus.site:2082/live/NHWSZ/YVKFH/576555.m3u8
 http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276792.m3u8
 
 #EXTINF:-1 COMEDY CENTRAL tvg-id="ComedyCentral.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/comedy_central.jpg" group-title="Entretenimiento", COMEDY CENTRAL
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/181856.m3u8
 
 #EXTINF:-1 HBO tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/hbo.png" group-title="Cine & Series", HBO
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29138.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/242029.m3u8
 
 #EXTINF:-1 HBO 2 tvg-id="HBO2.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/hbo_2.png" group-title="Cine & Series", HBO 2
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/173442.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/159126.m3u8
 
 #EXTINF:-1 HBO PLUS tvg-id="HBOPlus.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/hbo_plus.png" group-title="Cine & Series", HBO PLUS
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29148.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/19581.m3u8
 
 #EXTINF:-1 UFC tvg-id="" tvg-logo="https://wwwimage-intl.pplusstatic.com/thumbnails/photos/w600-q80/pplcrn/2026/02/13/19943bc4-0d75-45aa-af8c-064f890e37be.jpg?format=webp" group-title="Deportes", UFC
 
@@ -197,7 +197,7 @@ http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29148.m3u8
 http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276847.m3u8
 
 #EXTINF:-1 ESPN 2 tvg-id="ESPN2.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/espn_2.jpg" group-title="Deportes", ESPN 2
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/165504.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/588130.m3u8
 
 #EXTINF:-1 ESPN 3 tvg-id="ESPN3.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/espn_3.jpg" group-title="Deportes", ESPN 3
 http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276849.m3u8
@@ -225,13 +225,11 @@ http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276851.m3u8
 http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276852.m3u8
 
 #EXTINF:-1 FOX SPORTS 3 tvg-id="FoxSports3.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_3.jpg" group-title="Deportes", FOX SPORTS 3
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/208743.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/588166.m3u8
 
 #EXTINF:-1 FOX SPORTS PREMIUM tvg-id="FoxSportsPremium.mx"tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_premium.jpg" group-title="Deportes", FOX SPORTS PREMIUM
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/207757.m3u8
 
 #EXTINF:-1 TUDN tvg-id="TUDN.mx" tvg-logo="https://images.vix.com/prd/channel-landscape/674614444428721c809d6a61/3cce5415881434d79fa05de7c277b0f9?tr=w-350,ar-16-9,q-30" group-title="Deportes", TUDN
-http://dnsvod.com:8080/live/bvGHmAu6Dk/baDzWh2q4c/169942.m3u8
 
 #EXTINF:-1 TNT SPORTS Premium tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/tnt_sports_premium.png" group-title="Deportes", TNT SPORTS Premium
 http://200.115.120.1:8000/play/ca040/index.m3u8
@@ -249,7 +247,7 @@ http://200.115.120.1:8000/play/ca040/index.m3u8
 
 
 #EXTINF:-1 CLARO SPORTS tvg-id="ClaroSports" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/claro_sports.png" group-title="Deportes",CLARO SPORTS 
-https://dai.google.com/linear/hls/event/yINISWAPQ0CPhPixe-40wQ/master.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/456657.m3u8
 
 #EXTINF:-1 AFIZZIONADOS tvg-id="Afizzionados.mx" tvg-logo="https://www.izzigo.tv/images/ch/1140/LOGO/m/0" group-title="Deportes", AFIZZIONADOS
 
@@ -271,10 +269,10 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 http://xdplus.site:2082/live/NHWSZ/YVKFH/576517.m3u8
 
 #EXTINF:-1 ANIMAL PLANET tvg-id="AnimalPlanet.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/animal_planet.jpg" group-title="Mundo & Cultura", ANIMAL PLANET
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29325.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9517.m3u8
 
 #EXTINF:-1 HISTORY tvg-id="HistoryChannel.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/history.jpg" group-title="Mundo & Cultura", HISTORY
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29306.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/53074.m3u8
 
 #EXTINF:-1 HISTORY 2 tvg-id="History2.mx" tvg-logo="https://www.izzigo.tv/images/repository/067/16333067-SNAPSHOT-m.jpg" group-title="Mundo & Cultura", HISTORY 2
 
@@ -308,7 +306,7 @@ http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29306.m3u8
 #EXTINF:-1 DISCOVERY INVESTIGATION tvg-id="InvestigationDiscovery.mx" tvg-logo="https://www.izzigo.tv/images/repository/048/16333048-SNAPSHOT-m.jpg" group-title="Mundo & Cultura",DISCOVERY INVESTIGATION 
 
 #EXTINF:-1 DISCOVERY TURBO tvg-id="DiscoveryTurboLatinAmerica.pa" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/discovery_turbo.jpg" group-title="Mundo & Cultura", DISCOVERY TURBO
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/29381.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/19505.m3u8
 
 #EXTINF:-1 MTV LIVE tvg-id="MTVLive.us" tvg-logo="https://www.nicepng.com/png/full/57-579706_mtv-live-hd-mtv-live-logo.png" group-title="Musica", MTV LIVE
 
@@ -328,15 +326,15 @@ https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 
 
 #EXTINF:-1 TELEHIT tvg-id="TelehitHD.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telehit.png" group-title="Musica", TELEHIT 
-http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276798.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/199531.m3u8
 
 #EXTINF:-1 TELEHIT URBANO tvg-id="" tvg-logo="https://www.izzigo.tv/images/ch/77/LOGO/m/0" group-title="Musica", TELEHIT URBANO
 
 #EXTINF:-1 TELEHIT + tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telehit_plus.png" group-title="Musica", TELEHIT +
-http://jumangis.cloud:2082/live/Margarito/tXBU2WnnL8/62840.m3u8
+http://s3.e-cdn.me:80/live/Bengamenbukinafaso2026/msvrpi45e1/276798.m3u8
 
 #EXTINF:-1 BANDAMAX tvg-id="Bandamax.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/bandamax.png" group-title="Musica", BANDAMAX
-http://xdplus.site:2082/live/NHWSZ/YVKFH/576567.m3u8
+http://xdplus.site:2082/live/NHWSZ/YVKFH/9621.m3u8
 
 #EXTINF:-1 VIDEO ROLA tvg-id="VideoRola.mx" tvg-logo="https://dish.com.mx/mvshub/assets/img/logos/en-vivo/musica/video_rola.svg" group-title="Musica", VIDEO ROLA
 
