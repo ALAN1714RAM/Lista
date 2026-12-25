@@ -55,7 +55,7 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46143.m3u8
 #EXTINF:-1 GOLDEN EDGE tvg-id="GoldenEdge.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_edge.png" group-title="Cine & Series", GOLDEN EDGE
 http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46139.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_premier.png" group-title="Cine & Series",GOLDEN PREMIER
-#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b39fdb1efc89fa2b791bdce8428c3e09:1941081db257b29643c95783d3a2c5cd
 https://live-pv-ta.amazon.fastly-edge.com/gru-nitro/live/clients/dash/enc/1pyrprmguo/out/v1/e63748f718754f6ca76df9ce757b10f5/cenc.mpd
