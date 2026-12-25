@@ -58,7 +58,7 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46139.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/GOLDEN_PREMIER
+#KODIPROP:inputstream.adaptive.license_key=b39fdb1efc89fa2b791bdce8428c3e09:1941081db257b29643c95783d3a2c5cd
 https://live-pv-ta.amazon.fastly-edge.com/gru-nitro/live/clients/dash/enc/1pyrprmguo/out/v1/e63748f718754f6ca76df9ce757b10f5/cenc.mpd
 #EXTINF:-1 TNT tvg-id="TNTMexico.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/tnt.png" group-title="Cine & Series", TNT
 http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/195629.m3u8
