@@ -45,15 +45,26 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/79072.m3u8
 #EXTINF:-1 DISNEY JR tvg-id="DisneyJunior.mx" tvg-logo="https://www.izzigo.tv/images/ch/112/LOGO/m/0" group-title="Infantil", DISNEY JR
 #EXTINF:-1 TEEN NICK tvg-logo="https://www.izzigo.tv/images/ch/296/LOGO/m/0" group-title="Infantil", TEEN NICK
 #EXTINF:-1 BIT ME tvg-id="BitMe.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/bitme.png" group-title="Infantil", BIT ME
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/BITME
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qej0n9zmvv/out/v1/93a227dbeef84293b95683c10fd88da2/cenc.mpd
 #EXTINF:-1 NAT GEO KIDS tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Natgeo_Kids_logo.svg/1280px-Natgeo_Kids_logo.svg.png" group-title="Infantil", NAT GEO KIDS
 #EXTINF:-1 A3CINE tvg-logo="https://www.izzigo.tv/images/repository/072/16333072-SNAPSHOT-m.jpg" group-title="Entretenimiento", A3CINE
 #EXTINF:-1 DE PELICULA + tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/de_pelicula.jpg" group-title="Old Movies", DE PELICULA +
 http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46118.m3u8
 #EXTINF:-1 GOLDEN + tvg-id="GoldenPlus.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_plus.png" group-title="Cine & Series", GOLDEN +
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/GOLDEN-
+https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/o09knwldwh/out/v1/15f9f74c888e4fdd9815ea94635ae4db/cenc.mpd
 #EXTINF:-1 GOLDEN tvg-id="Golden.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden.png" group-title="Cine & Series", GOLDEN
 http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46143.m3u8
 #EXTINF:-1 GOLDEN EDGE tvg-id="GoldenEdge.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_edge.png" group-title="Cine & Series", GOLDEN EDGE
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46139.m3u8
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/GOLDEN_EDGE
+https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/xv3tnoayi8/out/v1/46aaaeb778de4cd39893d88a7f93b05a/cenc.mpd
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/golden_premier.png" group-title="Cine & Series",GOLDEN PREMIER
 #KODIPROP:inputstreamaddon=inputstream.adaptive=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -91,7 +102,7 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/4734.m3u8
 #EXTINF:-1 MAS CHIC tvg-id="MasChic.co" tvg-logo="https://www.izzigo.tv/images/ch/68/LOGO/m/0" group-title="Entretenimiento", MAS CHIC
 #EXTINF:-1 LIFETIME tvg-id="Lifetime.mx" tvg-logo="https://www.izzigo.tv/images/repository/053/16333053-SNAPSHOT-m.jpg" group-title="Entretenimiento", LIFETIME
 #EXTINF:-1 PASIONES tvg-id="Pasiones.us" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/pasiones.png" group-title="Entretenimiento", PASIONES
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/79073.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/47.m3u8
 #EXTINF:-1 DISTRITO COMEDIA tvg-id="DistritoComedia.mx" tvg-logo="https://www.izzigo.tv/images/repository/082/13807082-SNAPSHOT-m.png" group-title="Entretenimiento", DISTRITO COMEDIA
 #EXTINF:-1 STAR CHANNEL tvg-id="StarChannelMexico.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/star_channel.png" group-title="Cine & Series", STAR CHANNEL
 http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/46189.m3u8
@@ -124,26 +135,56 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/591989.m3u8
 #EXTINF:-1 LIGA DE CAMPEONS 2 M+ tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP1.png" group-title="Deportes", LIGA DE CAMPEONES 2 M+
 #EXTINF:-1 DAZN tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DAZN_logo.svg/1200px-DAZN_logo.svg.png" group-title="Deportes", DAZN
 #EXTINF:-1 DAZN 2 tvg-logo="https://boxtvmania.files.wordpress.com/2018/08/1_0_19_7a_b_85_c00000_0_0_01.png" group-title="Deportes", DAZN 2
-#EXTINF:-1 FOX SPORTS tvg-id="FoxSports.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports.jpg" group-title="Deportes", FOX SPORTS
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/592003.m3u8
-#EXTINF:-1 FOX SPORTS 2 tvg-id="FoxSports2.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_2.jpg" group-title="Deportes", FOX SPORTS 2
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/592007.m3u8
-#EXTINF:-1 FOX SPORTS 3 tvg-id="FoxSports3.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_3.jpg" group-title="Deportes", FOX SPORTS 3
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/592011.m3u8
-#EXTINF:-1 FOX SPORTS PREMIUM tvg-id="FoxSportsPremium.mx"tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_premium.jpg" group-title="Deportes", FOX SPORTS PREMIUM
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/592012.m3u8
+#EXTINF:-1 NACION DEPORTES tvg-id="FoxSports.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports.jpg" group-title="Deportes", NACION DEPORTES
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=2fbdaa3bea0d0323ae011b318d1db716&key=8726ef7eaf5b9dce15fb6aa9f80bd53f
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
+#EXTINF:-1 NACION DEPORTES 2 tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nacion_deportes_2.png" group-title="Deportes", NACION DEPORTES 2
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=8836fb04d62dc64c9f8a39ef8640d5eb&key=d4f05ce56c5231b7cdf53455bea58621
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
+#EXTINF:-1 NACION DEPORTES 3 tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nacion_deportes_3.png" group-title="Deportes", NACION DEPORTES 3
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=11c8c1c2ef0385cf1e64d44bb9c3a395&key=5769730ffbdc4b2fd8945929d9ace063
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
+#EXTINF:-1 NACION DEPORTES PREMIUM tvg-id="FoxSportsPremium.mx"tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_premium.jpg" group-title="Deportes", NACION DEPORTES PREMIUM
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426
+https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 #EXTINF:-1 TUDN tvg-id="TUDN.mx" tvg-logo="https://images.vix.com/prd/channel-landscape/674614444428721c809d6a61/3cce5415881434d79fa05de7c277b0f9?tr=w-350,ar-16-9,q-30" group-title="Deportes", TUDN
-http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/592016.m3u8
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=763ce1ebcaf23502c8cf357c6ef423e1&key=0c5e6c0820a1ea28753721db00272411
+https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/26hxutyti4/out/v1/c7064d5b251a4564b53e0854426b9c8f/cenc.mpd
 #EXTINF:-1 TNT SPORTS Premium tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/tnt_sports_premium.png" group-title="Deportes", TNT SPORTS Premium
 http://200.115.120.1:8000/play/ca040/index.m3u8
+#EXTINF:-1 PREMIER LEAGUE tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/premier_league.png" group-title="Deportes", PREMIER LEAGUE
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=788284538616a73b56214e90196a6e0f&keyid=1106fb025da5b31657618344099c6c14
+https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
+#EXTINF:-1 BUNDESLIGUE tvg-id="SkySports1.mx" tvg-logo="https://www.izzigo.tv/images/repository/995/16713995-SNAPSHOT-m.jpg" group-title="Deportes", BUNDESLIGUE
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?key=dfe35a85f9ba6326a2f9f8514bac99b8&keyid=28c270de72ed2ffab8b477c2f3d35c61
+https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd
 #EXTINF:-1 SKY SPORTS tvg-id="SkySports1.mx" tvg-logo="https://www.izzigo.tv/images/repository/995/16713995-SNAPSHOT-m.jpg" group-title="Deportes", SKY SPORTS
 #EXTINF:-1 FIFA+ Roku tvg-logo="https://www.samsungtvplus.com/img/homepage/desktop/M5/2-Sports/3-FIFA.png" group-title="Deportes", FIFA+ Roku
 #EXTINF:-1 FOX ONE tvg-id="" tvg-logo="https://play-lh.googleusercontent.com/u6KUgKFB7TMo_VxUIibyZd3oLdErNuCGR4egsIXtezVentw0IkS_ZgOPqh01Dzox8TUspJLe3Nx3pg9oYkQh=w416-h235-rw" group-title="Deportes", FOX ONE
-#EXTINF:-1 FOX (TUBI) tvg-id="" tvg-logo="https://canvas-lb.tubitv.com/opts/G7q5tQjIMphSBw==/df0c23d5-c4d5-4aaf-98a3-e4063ed2e806/CNcHEKgEOgUxLjEuOQ==" group-title="Deportes", FOX (TUBI)
+#EXTINF:-1 FOX (TUBI) tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_tubi.png" group-title="Deportes", FOX (TUBI)
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=8ec2e6248abe2e10e16e439c9b85ffd8&key=f121b015c2a5197828355fb6a874c297
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
 #EXTINF:-1 TVC DEPORTEStvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/416567-8c.png" group-title="Deportes", TVC DEPORTES
 #EXTINF:-1 CLARO SPORTS tvg-id="ClaroSports" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/claro_sports.png" group-title="Deportes",CLARO SPORTS
 #EXTINF:-1 AFIZZIONADOS tvg-id="Afizzionados.mx" tvg-logo="https://www.izzigo.tv/images/ch/1140/LOGO/m/0" group-title="Deportes", AFIZZIONADOS
-#EXTINF:-1 BEIN SPORTS tvg-logo="https://www.beinsportsxtra.com/_next/image?url=https%3A%2F%2Fresources.beinsportsxtra.com%2Fxtra%2Flogo_bein_sport_xtra_espanol_plain_dfc8c8970b.png&w=1920&q=100" group-title="Deportes", BEIN SPORTS
+#EXTINF:-1 BEIN SPORTS tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/bein_sports.png", BEIN SPORTS
+https://bein-esp-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 RED BULL TV tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/redbull_tv.png" group-title="Deportes", RED BULL TV
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTINF:-1 ADRENALINA SPORTS tvg-id="AdrenalinaSportsNetwork.us" tvg-logo="https://www.izzigo.tv/images/ch/145/LOGO/m/0" group-title="Deportes", ADRENALINA SPORTS
@@ -167,7 +208,8 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 #EXTINF:-1 DISCOVERY WORLD tvg-logo="https://www.izzigo.tv/images/repository/077/13807077-SNAPSHOT-m.png" group-title="Mundo & Cultura", DISCOVERY WORLD
 #EXTINF:-1 DISCOVERY INVESTIGATION tvg-id="InvestigationDiscovery.mx" tvg-logo="https://www.izzigo.tv/images/repository/048/16333048-SNAPSHOT-m.jpg" group-title="Mundo & Cultura",DISCOVERY INVESTIGATION
 #EXTINF:-1 DISCOVERY TURBO tvg-id="DiscoveryTurboLatinAmerica.pa" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/discovery_turbo.jpg" group-title="Mundo & Cultura", DISCOVERY TURBO
-#EXTINF:-1 MTV LIVE tvg-id="MTVLive.us" tvg-logo="https://www.nicepng.com/png/full/57-579706_mtv-live-hd-mtv-live-logo.png" group-title="Musica", MTV LIVE
+#EXTINF:-1 MTV LIVE tvg-id="MTVLive.us" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/mtv_live.png" group-title="Musica", MTV LIVE
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 MTV 00s tvg-logo="https://www.izzigo.tv/images/ch/78/LOGO/m/0" group-title="Musica", MTV 00s
 #EXTINF:-1 MTV tvg-id="MTV.mx" tvg-logo="https://www.izzigo.tv/images/repository/846/16414846-SNAPSHOT-m.jpg" group-title="Musica", MTV
 #EXTINF:-1 MTV HITS tvg-logo="https://www.izzigo.tv/images/ch/76/LOGO/m/0" group-title="Musica", MTV HITS
@@ -176,8 +218,20 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_3360.m3u8
 https://mdstrm.com/live-stream-playlist/57b4dc126338448314449d0c.m3u8
 #EXTINF:-1 HAVOC tvg-logo="https://imgn.cdn.iutpcdn.com/IMGS/CHANNEL/SUPER_LIGHT/416677-8c.png" group-title="Musica", HAVOC
 #EXTINF:-1 TELEHIT tvg-id="TelehitHD.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telehit.png" group-title="Musica", TELEHIT
-#EXTINF:-1 TELEHIT URBANO tvg-id="" tvg-logo="https://www.izzigo.tv/images/ch/77/LOGO/m/0" group-title="Musica", TELEHIT URBANO
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TELEHIT
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/69onjpmgph/out/v1/bffe5e192607426d850350fcb751674b/cenc.mpd
+#EXTINF:-1 TELEHIT MUSICA tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telehit_musica.png" group-title="Musica", TELEHIT MUSICA
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TELEHIT_MUSICA
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lv91k1unfv/out/v1/ab233dee5c6a40279e173e3497e36d21/cenc.mpd
 #EXTINF:-1 TELEHIT + tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/telehit_plus.png" group-title="Musica", TELEHIT +
+#KODIPROP:inputstreamaddon=inputstream.adaptive=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TELEHIT_PLUS
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7jpwtuowu/out/v1/49b2bba643474563ac665c307e5e5306/cenc.mpd
 #EXTINF:-1 BANDAMAX tvg-id="Bandamax.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/bandamax.png" group-title="Musica", BANDAMAX
 #EXTINF:-1 VIDEO ROLA tvg-id="VideoRola.mx" tvg-logo="https://dish.com.mx/mvshub/assets/img/logos/en-vivo/musica/video_rola.svg" group-title="Musica", VIDEO ROLA
 #EXTINF:-1 FOROTV tvg-id="ForoTv.mx" tvg-logo="https://www.izzigo.tv/images/repository/839/13748839-SNAPSHOT-m.png" group-title="Noticias", FOROTV
