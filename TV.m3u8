@@ -135,7 +135,7 @@ http://ecuatvip.com:80/live/ALFREDO123ARRIAGADA/sgc9bFpS5u/591989.m3u8
 #EXTINF:-1 LIGA DE CAMPEONS 2 M+ tvg-logo="https://www.movistarplus.es/recorte/m-NEO/canal/CHAP1.png" group-title="Deportes", LIGA DE CAMPEONES 2 M+
 #EXTINF:-1 DAZN tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/DAZN_logo.svg/1200px-DAZN_logo.svg.png" group-title="Deportes", DAZN
 #EXTINF:-1 DAZN 2 tvg-logo="https://boxtvmania.files.wordpress.com/2018/08/1_0_19_7a_b_85_c00000_0_0_01.png" group-title="Deportes", DAZN 2
-#EXTINF:-1 NACION DEPORTES tvg-id="FoxSports.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports.jpg" group-title="Deportes", NACION DEPORTES
+#EXTINF:-1 NACION DEPORTES tvg-id="FoxSports.mx" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nacion_deportes.png" group-title="Deportes", NACION DEPORTES
 #KODIPROP:inputstreamaddon=inputstream.adaptive=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=2fbdaa3bea0d0323ae011b318d1db716&key=8726ef7eaf5b9dce15fb6aa9f80bd53f
@@ -150,7 +150,7 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=11c8c1c2ef0385cf1e64d44bb9c3a395&key=5769730ffbdc4b2fd8945929d9ace063
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
-#EXTINF:-1 NACION DEPORTES PREMIUM tvg-id="FoxSportsPremium.mx"tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/fox_sports_premium.jpg" group-title="Deportes", NACION DEPORTES PREMIUM
+#EXTINF:-1 NACION DEPORTES PREMIUM tvg-id="" tvg-logo="https://raw.githubusercontent.com/ALAN1714RAM/Lista/refs/heads/main/logos/nacion_deportes_premium.png" group-title="Deportes", NACION DEPORTES PREMIUM
 #KODIPROP:inputstreamaddon=inputstream.adaptive=dash
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=9f327d24c66fbd84e15ab5c9ead7c7a4&key=83837185529c0c4048f81386c2d36426
